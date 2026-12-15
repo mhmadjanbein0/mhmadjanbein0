@@ -9,7 +9,7 @@
 
 ## About
 
-Hi 👋 I'm **Mohamad**, a 3rd-year Electrical Engineering student at the Lebanese University, Faculty of Engineering (ULFG). I plan to specialize in Computer Engineering in my fourth year.
+Hi 👋 I'm **Mohamad**, a 3rd-year Electrical Engineering student at the Lebanese University, Faculty of Engineering (ULFG). 
 
 I like working where hardware and software meet: embedded systems, smart systems and cybersecurity. So far I've worked with algorithm design, circuit analysis, microcontrollers and system simulation.
 
