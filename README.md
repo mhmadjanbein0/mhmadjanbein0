@@ -9,11 +9,11 @@
 
 ## About
 
-Hi 👋 I'm **Mohamad**, a 3rd-year Electrical Engineering student at the Lebanese University, Faculty of Engineering (ULFG). 
+Hi 👋 I'm **Mohamad**, a 3rd-year Electrical Engineering student at the Lebanese University, Faculty of Engineering (ULFG).
 
-I like hands-on engineering: electronics, microcontrollers and the code that runs on them. I work with the ESP32 and use it for wireless security projects. I've also worked with algorithm design, circuit analysis and system simulation.
+I like circuit design, electronics and embedded systems. I work with microcontrollers, particularly the ESP32, exploring wireless communication, sensing and security.
 
-I use this page to share what I build and to learn from other people's work. If you see something I could do better, open an issue. I'd like to hear it.
+I'm also interested in algorithm design and system simulation. I enjoy combining hardware and software to build practical projects and learn from the engineering community. If you see something I could do better, open an issue.
 
 ## Projects
 
