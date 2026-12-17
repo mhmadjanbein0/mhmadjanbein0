@@ -19,7 +19,7 @@ I'm also interested in algorithm design and system simulation. I enjoy combining
 
 | Project | What it is | Built with | Status |
 | :-- | :-- | :-- | :-- |
-| **Chess Tournament Manager** | Windows desktop app that runs a Swiss-system chess tournament: pairings, results and live standings with Buchholz tie-breaks | C#, WPF, MVVM | Early beta, public release coming |
+| [**SwissGrid**](https://github.com/mhmadjanbein0/SwissGrid) | Windows desktop app for running Swiss-system chess tournaments: automatic pairings, fast result entry and live standings with FIDE tie-breaks | C#, WPF, MVVM | [v2.1 released](https://github.com/mhmadjanbein0/SwissGrid/releases/latest) |
 | [**Sorting algorithms**](https://github.com/mhmadjanbein0/sorting-algorithms-) | Classic sorting algorithms written from scratch to learn how they work | C | Learning project |
 | **ESP32 projects** | Experiments in Wi-Fi sensing and wireless security | ESP32 | Coming soon |
 
