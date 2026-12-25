@@ -19,15 +19,15 @@ I'm also interested in algorithm design and system simulation. I enjoy combining
 
 | Project | What it is | Built with | Status |
 | :-- | :-- | :-- | :-- |
-| [**SwissGrid**](https://github.com/mhmadjanbein0/SwissGrid) | Windows desktop app for running Swiss-system chess tournaments: automatic pairings, fast result entry and live standings with FIDE tie-breaks | C#, WPF, MVVM | [v2.1 released](https://github.com/mhmadjanbein0/SwissGrid/releases/latest) |
+| [**WiScope**](https://github.com/mhmadjanbein0/WiScope) | Passive Wi-Fi analyzer: an ESP32-S3 listens to the air and a live dashboard shows networks, data per device, channel load and the WPA2 handshake | ESP32-S3, C++, Python, JavaScript | [v1.0.0 released](https://github.com/mhmadjanbein0/WiScope/releases/latest) |
+| [**SwissGrid**](https://github.com/mhmadjanbein0/SwissGrid) | Windows desktop app for running Swiss-system chess tournaments: automatic pairings, fast result entry and live standings with FIDE tie-breaks | C#, WPF, MVVM | [v2.2.3 released](https://github.com/mhmadjanbein0/SwissGrid/releases/latest) |
 | [**Sorting algorithms**](https://github.com/mhmadjanbein0/sorting-algorithms-) | Classic sorting algorithms written from scratch to learn how they work | C | Learning project |
-| **ESP32 projects** | Experiments in Wi-Fi sensing and wireless security | ESP32 | Coming soon |
 
 ## Tools
 
 <p>
   <img src="assets/esp32.svg" height="48" alt="ESP32">
-  <img src="https://skillicons.dev/icons?i=c,cs,dotnet,matlab,arduino,linux,kali,latex,git,github" alt="C, C#, .NET, MATLAB, Arduino, Linux, Kali Linux, LaTeX, Git, GitHub">
+  <img src="https://skillicons.dev/icons?i=c,cs,dotnet,python,matlab,arduino,linux,kali,latex,git,github" alt="C, C#, .NET, Python, MATLAB, Arduino, Linux, Kali Linux, LaTeX, Git, GitHub">
 </p>
 
 ## Contribution activity
