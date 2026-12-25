@@ -3,7 +3,7 @@ from pathlib import Path
 
 NAME = "Mohamad Janbein"
 ROLE = "Electrical Engineering Student"
-LINES = ["Hands-on engineering", "ESP32 | Electronics | Security"]
+LINES = ["Learning by building", "ESP32 | Electronics | Security"]
 W, H, CW, STEP = 900, 280, 13.2, 5.0
 MONO = "ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace"
 total = STEP * len(LINES)

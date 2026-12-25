@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Mohamad Janbein, Electrical Engineering student. Hands-on engineering: ESP32, electronics, security.">
+  <img src="assets/banner.svg" width="100%" alt="Mohamad Janbein, Electrical Engineering student. Learning by building: ESP32, electronics, security.">
 </p>
 
 <p align="center">
