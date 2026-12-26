@@ -13,13 +13,14 @@ Hi 👋 I'm **Mohamad**, a 3rd-year Electrical Engineering student at the Lebane
 
 I like circuit design, electronics and embedded systems. I work with microcontrollers, particularly the ESP32, exploring wireless communication, sensing and security.
 
-I'm also interested in algorithm design and system simulation. I enjoy combining hardware and software to build practical projects and learn from the engineering community. If you see something I could do better, open an issue.
+I'm also interested in algorithm design and system simulation. I turn hardware and software into practical tools, and I'm always open to learning from other engineers. If you see something I could do better, open an issue.
 
 ## Projects
 
 | Project | What it is | Built with | Status |
 | :-- | :-- | :-- | :-- |
-| [**WiScope**](https://github.com/mhmadjanbein0/WiScope) | Passive Wi-Fi analyzer: an ESP32-S3 listens to the air and a live dashboard shows networks, data per device, channel load and the WPA2 handshake | ESP32-S3, C++, Python, JavaScript | [v1.0.0 released](https://github.com/mhmadjanbein0/WiScope/releases/latest) |
+| [**WiScope**](https://github.com/mhmadjanbein0/WiScope) | Passive Wi-Fi and Bluetooth LE analyzer: an ESP32-S3 listens to the air and a live dashboard shows networks, nearby devices, data per device, channel load and the WPA2 handshake | ESP32-S3, C++, Python, JavaScript | [v2.0.0 released](https://github.com/mhmadjanbein0/WiScope/releases/latest) |
+| **Sakin** (ساكن) | Senses whether someone is still or moving from Wi-Fi signals alone, with no camera: an ESP32-S3 reads the channel state information (CSI) and a live plot shows Still or Moving. The name is Arabic for both "still" and "resident" | ESP32-S3, C++, Python | In progress |
 | [**SwissGrid**](https://github.com/mhmadjanbein0/SwissGrid) | Windows desktop app for running Swiss-system chess tournaments: automatic pairings, fast result entry and live standings with FIDE tie-breaks | C#, WPF, MVVM | [v2.2.3 released](https://github.com/mhmadjanbein0/SwissGrid/releases/latest) |
 | [**Sorting algorithms**](https://github.com/mhmadjanbein0/sorting-algorithms-) | Classic sorting algorithms written from scratch to learn how they work | C | Learning project |
 
