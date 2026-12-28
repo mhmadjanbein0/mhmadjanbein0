@@ -19,10 +19,10 @@ I'm also interested in algorithm design and system simulation. I turn hardware a
 
 | Project | What it is | Built with | Status |
 | :-- | :-- | :-- | :-- |
-| [**WiScope**](https://github.com/mhmadjanbein0/WiScope) | Passive Wi-Fi and Bluetooth LE analyzer: an ESP32-S3 listens to the air and a live dashboard shows networks, nearby devices, data per device, channel load and the WPA2 handshake | ESP32-S3, C++, Python, JavaScript | [v2.0.0 released](https://github.com/mhmadjanbein0/WiScope/releases/latest) |
+| [**WiScope**](https://github.com/mhmadjanbein0/WiScope) | Passive Wi-Fi and Bluetooth LE analyzer: an ESP32-S3 listens to the air and a live dashboard shows networks, nearby devices, data per device, channel load and the WPA2 handshake. With an optional nRF24L01+ module it also shows how busy the whole 2.4 GHz band is | ESP32-S3, C++, Python, JavaScript | [![WiScope latest release](https://img.shields.io/github/v/release/mhmadjanbein0/WiScope?label=release&color=2bb8a6&labelColor=30363d)](https://github.com/mhmadjanbein0/WiScope/releases/latest) |
 | **Sakin** (ساكن) | Senses whether someone is still or moving from Wi-Fi signals alone, with no camera: an ESP32-S3 reads the channel state information (CSI) and a live plot shows Still or Moving. The name is Arabic for both "still" and "resident" | ESP32-S3, C++, Python | In progress |
-| [**SwissGrid**](https://github.com/mhmadjanbein0/SwissGrid) | Windows desktop app for running Swiss-system chess tournaments: automatic pairings, fast result entry and live standings with FIDE tie-breaks | C#, WPF, MVVM | [v2.2.3 released](https://github.com/mhmadjanbein0/SwissGrid/releases/latest) |
-| [**Sorting algorithms**](https://github.com/mhmadjanbein0/sorting-algorithms-) | Classic sorting algorithms written from scratch to learn how they work | C | Learning project |
+| [**SwissGrid**](https://github.com/mhmadjanbein0/SwissGrid) | Windows desktop app for running Swiss-system chess tournaments: automatic pairings, fast result entry and live standings with FIDE tie-breaks, and export to PDF, Excel and the FIDE report format (TRF) | C#, WPF, MVVM | [![SwissGrid latest release](https://img.shields.io/github/v/release/mhmadjanbein0/SwissGrid?label=release&color=2bb8a6&labelColor=30363d)](https://github.com/mhmadjanbein0/SwissGrid/releases/latest) |
+| [**Sorting algorithms**](https://github.com/mhmadjanbein0/sorting-algorithms-) | Classic sorting algorithms written from scratch to learn how they work, with tests | C | Learning project |
 
 ## Tools
 
