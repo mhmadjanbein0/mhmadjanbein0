@@ -41,4 +41,5 @@ I'm also interested in algorithm design and system simulation. I turn hardware a
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohamad-janbein-5681492a0"><img src="https://img.shields.io/badge/LinkedIn-Mohamad%20Janbein-0a66c2?style=for-the-badge" alt="LinkedIn: Mohamad Janbein"></a>
+  <a href="mailto:mhmad.janbein@st.ul.edu.lb"><img src="https://img.shields.io/badge/Email-Contact%20me-2bb8a6?style=for-the-badge" alt="Email Mohamad Janbein"></a>
 </p>
