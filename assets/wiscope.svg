@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 425" role="img" aria-label="WiScope at a glance: an ESP32-S3 hears Wi-Fi, Bluetooth LE and, with an nRF24L01+ module, the whole 2.4 GHz band. You get networks and devices, data per device, channel load, the WPA2 handshake, Wireshark captures and a PDF report. It only listens." font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 425" role="img" aria-label="WiScope at a glance: an ESP32-S3 hears Wi-Fi, Bluetooth LE and, with its SDR mode or an nRF24L01+ module, the whole 2.4 GHz band. You get networks and devices, data per device, channel load, the WPA2 handshake, a security check, Wireshark captures and a PDF report. It only listens." font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace">
 <rect width="900" height="425" rx="12" fill="#0d1117"/>
 <path d="M245 115H290L350 175H370" stroke="#8a5a3c" stroke-width="2" fill="none"/>
 <circle cx="245" cy="115" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
@@ -14,34 +14,38 @@
 <circle cx="245" cy="315" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
 <circle r="3.5" fill="#5eead4"><animateMotion dur="3.30s" begin="-0.8s" repeatCount="indefinite" path="M245 315H290L350 255H370"/></circle>
 <text x="36" y="313" font-size="17" fill="#f0f6fc" >The whole band</text>
-<text x="36" y="334" font-size="14" fill="#9da7b3" >with an nRF24L01+</text>
-<path d="M530 155H550L615 90H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
-<circle cx="645" cy="90" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
-<circle r="3.5" fill="#5eead4"><animateMotion dur="2.95s" begin="-0.4s" repeatCount="indefinite" path="M530 155H550L615 90H645"/></circle>
-<text x="664" y="96" font-size="17" fill="#f0f6fc" >Networks and devices</text>
-<path d="M530 179H562L601 140H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
-<circle cx="645" cy="140" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
-<circle r="3.5" fill="#5eead4"><animateMotion dur="3.30s" begin="-0.8s" repeatCount="indefinite" path="M530 179H562L601 140H645"/></circle>
-<text x="664" y="146" font-size="17" fill="#f0f6fc" >Data per device</text>
-<path d="M530 203H574L587 190H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
-<circle cx="645" cy="190" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
-<circle r="3.5" fill="#5eead4"><animateMotion dur="3.65s" begin="-1.2s" repeatCount="indefinite" path="M530 203H574L587 190H645"/></circle>
-<text x="664" y="196" font-size="17" fill="#f0f6fc" >Channel load</text>
-<path d="M530 227H574L587 240H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
-<circle cx="645" cy="240" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
-<circle r="3.5" fill="#5eead4"><animateMotion dur="4.00s" begin="-1.6s" repeatCount="indefinite" path="M530 227H574L587 240H645"/></circle>
-<text x="664" y="246" font-size="17" fill="#f0f6fc" >WPA2 handshake</text>
-<path d="M530 251H562L601 290H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
-<circle cx="645" cy="290" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
-<circle r="3.5" fill="#5eead4"><animateMotion dur="4.35s" begin="-2.0s" repeatCount="indefinite" path="M530 251H562L601 290H645"/></circle>
-<text x="664" y="296" font-size="17" fill="#f0f6fc" >Wireshark captures</text>
-<path d="M530 275H550L615 340H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
-<circle cx="645" cy="340" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
-<circle r="3.5" fill="#5eead4"><animateMotion dur="4.70s" begin="-2.4s" repeatCount="indefinite" path="M530 275H550L615 340H645"/></circle>
-<text x="664" y="346" font-size="17" fill="#f0f6fc" >PDF report</text>
+<text x="36" y="334" font-size="14" fill="#9da7b3" >SDR mode or nRF24L01+</text>
+<path d="M530 155H550L616 89H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
+<circle cx="645" cy="89" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
+<circle r="3.5" fill="#5eead4"><animateMotion dur="2.95s" begin="-0.4s" repeatCount="indefinite" path="M530 155H550L616 89H645"/></circle>
+<text x="664" y="95" font-size="17" fill="#f0f6fc" >Networks and devices</text>
+<path d="M530 175H562L606 131H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
+<circle cx="645" cy="131" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
+<circle r="3.5" fill="#5eead4"><animateMotion dur="3.30s" begin="-0.8s" repeatCount="indefinite" path="M530 175H562L606 131H645"/></circle>
+<text x="664" y="137" font-size="17" fill="#f0f6fc" >Data per device</text>
+<path d="M530 195H574L596 173H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
+<circle cx="645" cy="173" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
+<circle r="3.5" fill="#5eead4"><animateMotion dur="3.65s" begin="-1.2s" repeatCount="indefinite" path="M530 195H574L596 173H645"/></circle>
+<text x="664" y="179" font-size="17" fill="#f0f6fc" >Channel load</text>
+<path d="M530 215H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
+<circle cx="645" cy="215" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
+<circle r="3.5" fill="#5eead4"><animateMotion dur="4.00s" begin="-1.6s" repeatCount="indefinite" path="M530 215H645"/></circle>
+<text x="664" y="221" font-size="17" fill="#f0f6fc" >WPA2 handshake</text>
+<path d="M530 235H574L596 257H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
+<circle cx="645" cy="257" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
+<circle r="3.5" fill="#5eead4"><animateMotion dur="4.35s" begin="-2.0s" repeatCount="indefinite" path="M530 235H574L596 257H645"/></circle>
+<text x="664" y="263" font-size="17" fill="#f0f6fc" >Security check</text>
+<path d="M530 255H562L606 299H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
+<circle cx="645" cy="299" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
+<circle r="3.5" fill="#5eead4"><animateMotion dur="4.70s" begin="-2.4s" repeatCount="indefinite" path="M530 255H562L606 299H645"/></circle>
+<text x="664" y="305" font-size="17" fill="#f0f6fc" >Wireshark captures</text>
+<path d="M530 275H550L616 341H645" stroke="#8a5a3c" stroke-width="2" fill="none"/>
+<circle cx="645" cy="341" r="5" fill="#0d1117" stroke="#d08b5b" stroke-width="2"/>
+<circle r="3.5" fill="#5eead4"><animateMotion dur="5.05s" begin="-2.8s" repeatCount="indefinite" path="M530 275H550L616 341H645"/></circle>
+<text x="664" y="347" font-size="17" fill="#f0f6fc" >PDF report</text>
 <text x="36" y="48" font-size="16" fill="#e0a27a" >What it hears</text>
 <text x="664" y="48" font-size="16" fill="#e0a27a" >What you get</text>
-<rect x="362" y="171" width="10" height="8" fill="#d08b5b"/><rect x="362" y="211" width="10" height="8" fill="#d08b5b"/><rect x="362" y="251" width="10" height="8" fill="#d08b5b"/><rect x="528" y="151" width="10" height="8" fill="#d08b5b"/><rect x="528" y="175" width="10" height="8" fill="#d08b5b"/><rect x="528" y="199" width="10" height="8" fill="#d08b5b"/><rect x="528" y="223" width="10" height="8" fill="#d08b5b"/><rect x="528" y="247" width="10" height="8" fill="#d08b5b"/><rect x="528" y="271" width="10" height="8" fill="#d08b5b"/><rect x="370" y="135" width="160" height="160" rx="10" fill="#161b22" stroke="#d08b5b" stroke-width="2"/><circle cx="388" cy="153" r="4" fill="#8a5a3c"/>
+<rect x="362" y="171" width="10" height="8" fill="#d08b5b"/><rect x="362" y="211" width="10" height="8" fill="#d08b5b"/><rect x="362" y="251" width="10" height="8" fill="#d08b5b"/><rect x="528" y="151" width="10" height="8" fill="#d08b5b"/><rect x="528" y="171" width="10" height="8" fill="#d08b5b"/><rect x="528" y="191" width="10" height="8" fill="#d08b5b"/><rect x="528" y="211" width="10" height="8" fill="#d08b5b"/><rect x="528" y="231" width="10" height="8" fill="#d08b5b"/><rect x="528" y="251" width="10" height="8" fill="#d08b5b"/><rect x="528" y="271" width="10" height="8" fill="#d08b5b"/><rect x="370" y="135" width="160" height="160" rx="10" fill="#161b22" stroke="#d08b5b" stroke-width="2"/><circle cx="388" cy="153" r="4" fill="#8a5a3c"/>
 <text x="450" y="212" font-size="28" fill="#5eead4" font-weight="700" text-anchor="middle">WiScope</text>
 <text x="450" y="240" font-size="17" fill="#f0f6fc" text-anchor="middle">ESP32-S3</text>
 <text x="450" y="398" font-size="16" fill="#9da7b3" text-anchor="middle">It only listens: it never joins a network or transmits.</text>

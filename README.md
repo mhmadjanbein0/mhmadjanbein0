@@ -21,7 +21,7 @@ Always open to learning, sharing ideas, and connecting with fellow engineers.
 
 | Project | What it is | Built with | Status |
 | :-- | :-- | :-- | :-- |
-| [**WiScope**](https://github.com/mhmadjanbein0/WiScope) | Passive Wi-Fi and Bluetooth LE analyzer: an ESP32-S3 listens to the air and a live dashboard shows networks, nearby devices, data per device, channel load and the WPA2 handshake. With an optional nRF24L01+ module it also shows how busy the whole 2.4 GHz band is | ESP32-S3, C++, Python, JavaScript | [![WiScope latest release](https://img.shields.io/github/v/release/mhmadjanbein0/WiScope?label=release&color=2bb8a6&labelColor=30363d)](https://github.com/mhmadjanbein0/WiScope/releases/latest) |
+| [**WiScope**](https://github.com/mhmadjanbein0/WiScope) | Passive Wi-Fi and Bluetooth LE analyzer: an ESP32-S3 listens to the air and a live dashboard shows networks, nearby devices, data per device, channel load, the WPA2 handshake and a security check of each network. An SDR mode shows the signals across the whole 2.4 GHz band | ESP32-S3, C++, Python, JavaScript | [![WiScope latest release](https://img.shields.io/github/v/release/mhmadjanbein0/WiScope?label=release&color=2bb8a6&labelColor=30363d)](https://github.com/mhmadjanbein0/WiScope/releases/latest) |
 | **Sakin** (ساكن) | Senses whether someone is still or moving from Wi-Fi signals alone, with no camera: an ESP32-S3 reads the channel state information (CSI) and a live plot shows Still or Moving. The name is Arabic for both "still" and "resident" | ESP32-S3, C++, Python | In progress |
 | [**SwissGrid**](https://github.com/mhmadjanbein0/SwissGrid) | Windows desktop app for running Swiss-system chess tournaments: automatic pairings, fast result entry and live standings with FIDE tie-breaks, and export to PDF, Excel and the FIDE report format (TRF) | C#, WPF, MVVM | [![SwissGrid latest release](https://img.shields.io/github/v/release/mhmadjanbein0/SwissGrid?label=release&color=2bb8a6&labelColor=30363d)](https://github.com/mhmadjanbein0/SwissGrid/releases/latest) |
 | [**Sorting algorithms**](https://github.com/mhmadjanbein0/sorting-algorithms-) | Classic sorting algorithms written from scratch to learn how they work, with tests | C | Learning project |
@@ -36,7 +36,7 @@ Always open to learning, sharing ideas, and connecting with fellow engineers.
 ## WiScope at a glance
 
 <p align="center">
-  <a href="https://github.com/mhmadjanbein0/WiScope"><img src="assets/wiscope.svg" width="100%" alt="WiScope at a glance: an ESP32-S3 hears Wi-Fi, Bluetooth LE and, with an nRF24L01+ module, the whole 2.4 GHz band. You get networks and devices, data per device, channel load, the WPA2 handshake, Wireshark captures and a PDF report. It only listens."></a>
+  <a href="https://github.com/mhmadjanbein0/WiScope"><img src="assets/wiscope.svg" width="100%" alt="WiScope at a glance: an ESP32-S3 hears Wi-Fi, Bluetooth LE and, with its SDR mode or an nRF24L01+ module, the whole 2.4 GHz band. You get networks and devices, data per device, channel load, the WPA2 handshake, a security check, Wireshark captures and a PDF report. It only listens."></a>
 </p>
 
 ## Connect
