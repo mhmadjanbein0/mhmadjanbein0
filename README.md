@@ -11,9 +11,9 @@
 
 Hi 👋 I'm **Mohamad**, a 3rd-year Electrical Engineering student at the Lebanese University, Faculty of Engineering (ULFG).
 
-My interests include circuit design, electronics, embedded systems, and microcontrollers, particularly ESP32. I'm also interested in wireless communication, sensing, and security.
+I'm interested in circuit design, electronics and embedded systems, particularly the ESP32, as well as wireless communication, sensing and security. I also enjoy algorithm design, system simulation, and combining hardware and software to develop practical solutions.
 
-Other areas of interest include algorithm design and system simulation, with a focus on combining hardware and software to develop practical solutions.
+Right now I'm exploring what Wi-Fi and Bluetooth signals can reveal, from nearby devices to movement in a room, without a camera.
 
 Always open to learning, sharing ideas, and connecting with fellow engineers.
 
