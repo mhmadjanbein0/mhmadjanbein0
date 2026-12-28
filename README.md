@@ -33,10 +33,10 @@ Always open to learning, sharing ideas, and connecting with fellow engineers.
   <img src="https://skillicons.dev/icons?i=c,cs,dotnet,python,matlab,arduino,linux,kali,latex,git,github" alt="C, C#, .NET, Python, MATLAB, Arduino, Linux, Kali Linux, LaTeX, Git, GitHub">
 </p>
 
-## Contribution activity
+## WiScope at a glance
 
 <p align="center">
-  <img src="assets/breakout.svg" width="100%" alt="My contribution graph played as a breakout game">
+  <a href="https://github.com/mhmadjanbein0/WiScope"><img src="assets/wiscope.svg" width="100%" alt="WiScope at a glance: an ESP32-S3 hears Wi-Fi, Bluetooth LE and, with an nRF24L01+ module, the whole 2.4 GHz band. You get networks and devices, data per device, channel load, the WPA2 handshake, Wireshark captures and a PDF report. It only listens."></a>
 </p>
 
 ## Connect
